@@ -1,0 +1,730 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Russian resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_RUS)
+#ifdef _WIN32
+LANGUAGE LANG_RUSSIAN, SUBLANG_DEFAULT
+#pragma code_page(1251)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\Robot.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP  DISCARDABLE     "res\\Robot.bmp"
+IDB_BITMAP3             BITMAP  DISCARDABLE     "res\\back.bmp"
+IDB_BITMAP7             BITMAP  DISCARDABLE     "res\\Texture.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU PRELOAD DISCARDABLE 
+BEGIN
+    POPUP "&Файл"
+    BEGIN
+        MENUITEM "&Новая популяция",            ID_MENU_NEW
+        MENUITEM "&Открыть...",                 ID_MENU_OPEN
+        MENUITEM "&Сохранить",                  ID_MENU_SAVE, GRAYED
+        MENUITEM "Сохранить как...",            ID_MENU_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "В&ыход",                      ID_MENU_EXIT
+    END
+    POPUP "&Вид"
+    BEGIN
+        MENUITEM "Графики пригодности",         ID_VIEW_FITNESS
+        MENUITEM "Движение робота",             ID_VIEW_ROBOT, CHECKED
+        MENUITEM SEPARATOR
+        MENUITEM "Рассогласование",             ID_VIEW_LINE
+        MENUITEM "Траектория",                  ID_VIEW_TRAJECTORY
+        MENUITEM SEPARATOR
+        MENUITEM "Показать датчики",            ID_VIEW_DAT
+        MENUITEM "Показывать выходную нечеткую функцию", ID_VIEW_FUZDLG
+    END
+    POPUP "Препятствия"
+    BEGIN
+        MENUITEM "Откл.",                       ID_OBSTACLE_OFF, CHECKED
+        MENUITEM "Конфиг. 1",                   ID_OBSTACLE_ON1
+        MENUITEM "Конфиг. 2",                   ID_OBSTACLE_ON2
+        MENUITEM "Конфиг. 3",                   ID_OBSTACLE_ON3
+        MENUITEM "Конфиг. 4",                   ID_OBSTACLE_ON4
+    END
+    POPUP "Статус"
+    BEGIN
+        MENUITEM "Логическая схема",            ID_STATUS_LOGIC, CHECKED
+        MENUITEM "Текстовая информация",        ID_STATUS_TEXT
+        MENUITEM SEPARATOR
+        MENUITEM "Звуковой сигнал",             ID_STATUS_SOUND, CHECKED
+    END
+    POPUP "Настройка"
+    BEGIN
+        MENUITEM "Старт",                       ID_MENU_START
+        MENUITEM "Стоп",                        ID_MENU_STOP
+        MENUITEM "Оценить популяцию",           ID_MENU_VALUATION
+        MENUITEM SEPARATOR
+        MENUITEM "Популяция",                   ID_MENU_POPULATION
+        MENUITEM "Генетический алгоритм",       ID_MENU_GA
+        POPUP "Функция пригодности"
+        BEGIN
+            MENUITEM "Обычная функция пригодности", ID_MENU_FITNESS, CHECKED
+            MENUITEM "Нечеткая функция пригодности", ID_MENU_FITNESS_FUZZY
+        END
+        MENUITEM SEPARATOR
+        MENUITEM "Тестирование датчиков",       ID_MENU_TEST
+    END
+    MENUITEM "Обновить",                    ID_APP_REFRESH
+    POPUP "&?"
+    BEGIN
+        MENUITEM "&Вызов справки",              ID_MENU_HELP
+        MENUITEM SEPARATOR
+        MENUITEM "&О программе...",             ID_MENU_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG_GA DIALOG DISCARDABLE  50, 0, 367, 246
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметры ГА"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "Применить",IDOK,182,130,50,14
+    PUSHBUTTON      "Отмена",IDCANCEL,298,129,50,14
+    LTEXT           "Размер популяции :",IDC_STATIC,13,24,69,8
+    LTEXT           "Вероятность мутации :",IDC_STATIC,19,207,78,8
+    LTEXT           "Длина хромосомы :",IDC_STATIC,14,41,72,8
+    EDITTEXT        IDC_EDIT_POPULATION,89,23,26,14,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_EDIT_VERCROSS,131,178,26,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_VERMUTATION,103,206,26,14,ES_AUTOHSCROLL
+    GROUPBOX        "Настройка генетического алгоритма",IDC_STATIC,7,7,348,
+                    232
+    GROUPBOX        "Механизм отбора",IDC_STATIC,11,84,161,61
+    GROUPBOX        "Операторы кроссовера и мутации",IDC_STATIC,11,150,323,
+                    81
+    GROUPBOX        "",IDC_STATIC,178,34,171,44,BS_CENTER
+    EDITTEXT        IDC_EDIT_PARA,161,160,26,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Критерий останова :",IDC_STATIC,15,58,74,8
+    EDITTEXT        IDC_EDIT_STOP,89,57,26,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "популяций",IDC_STATIC,121,58,45,8
+    CONTROL         "Пропорциональный",IDC_RADIO1,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,19,98,83,10
+    CONTROL         "Элитный",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,19,112,
+                    45,10
+    CONTROL         "Отбор вытеснением",IDC_RADIO3,"Button",
+                    BS_AUTORADIOBUTTON,19,126,85,10
+    CONTROL         "Фиксированное число брачных пар :",IDC_RADIO4,"Button",
+                    BS_AUTORADIOBUTTON | WS_GROUP,19,160,141,10
+    CONTROL         "Вероятность скрещивания :",IDC_RADIO5,"Button",
+                    BS_AUTORADIOBUTTON,19,178,111,10
+    CONTROL         "Панмиксия",IDC_RADIO6,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,190,52,55,10
+    CONTROL         "Селективный",IDC_RADIO7,"Button",BS_AUTORADIOBUTTON,190,
+                    65,61,10
+    CONTROL         "Инбридинг",IDC_RADIO8,"Button",BS_AUTORADIOBUTTON,285,
+                    52,53,10
+    CONTROL         "Аутбридинг",IDC_RADIO9,"Button",BS_AUTORADIOBUTTON,285,
+                    65,55,10
+    LTEXT           "(значения от 0 до 1)",IDC_STATIC,55,187,70,8
+    GROUPBOX        "Тип кроссовера",IDC_STATIC,207,164,113,46
+    CONTROL         "Одноточечный",IDC_RADIO10,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,224,178,65,10
+    CONTROL         "Двухточечный",IDC_RADIO11,"Button",BS_AUTORADIOBUTTON,
+                    224,193,64,10
+    PUSHBUTTON      "Сброс",ID_BUTTON_RESET,239,130,50,14,BS_FLAT
+    LTEXT           "(не более 1/2 популяции)",IDC_STATIC,35,169,86,8
+    EDITTEXT        IDC_EDIT_TIME,279,16,37,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Время жизни особи -",IDC_STATIC,202,19,72,8
+    LTEXT           "тактов",IDC_STATIC,322,19,24,8
+    EDITTEXT        IDC_CHROMLENGTH,89,40,26,14,ES_AUTOHSCROLL | ES_READONLY | 
+                    ES_NUMBER
+    LTEXT           "(значения от 0 до 1)",IDC_STATIC,26,216,70,8
+    CTEXT           "Метод выбора родительской пары",IDC_STATIC,199,39,128,8
+    GROUPBOX        "",IDC_STATIC,178,33,171,16
+    EDITTEXT        IDC_EDIT_ITERAT,312,88,26,14,ES_AUTOHSCROLL | ES_NUMBER
+    LTEXT           "Количество ситуаций обучения каждой особи в поколении",
+                    IDC_STATIC,190,88,116,16
+    CONTROL         "Случайные точки на каждом поколении",IDC_CHECK1,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,190,110,153,10
+END
+
+IDD_DIALOG_CHROMOS DIALOG DISCARDABLE  130, 10, 225, 231
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Популяция"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,45,22,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,123,22,50,14
+    EDITTEXT        IDC_EDIT_CHROMOS,7,112,211,25,ES_MULTILINE | 
+                    ES_AUTOHSCROLL | ES_WANTRETURN | ES_NUMBER | WS_HSCROLL
+    GROUPBOX        "",IDC_STATIC,7,7,211,87
+    PUSHBUTTON      "",IDC_BUTTON_SELECT,20,42,184,28
+    CONTROL         "List1",IDC_LIST_CHROMOSOME,"SysListView32",LVS_REPORT | 
+                    LVS_SHOWSELALWAYS | LVS_NOLABELWRAP | LVS_EDITLABELS | 
+                    WS_BORDER | WS_TABSTOP,7,160,211,64
+    CONTROL         "ОС",IDC_CHECK_FEEDBACK,"Button",BS_AUTOCHECKBOX | 
+                    WS_DISABLED | WS_TABSTOP,27,79,26,10
+    CONTROL         "Откл. ЛЭ пользователя",IDC_CHECK_TYPELOGIC,"Button",
+                    BS_AUTOCHECKBOX | WS_DISABLED | WS_TABSTOP,57,79,96,10
+    CONTROL         "8/4 ЛЭ",IDC_CHECK_NUMBLOGIC,"Button",BS_AUTOCHECKBOX | 
+                    WS_DISABLED | WS_TABSTOP,153,79,39,10
+    GROUPBOX        "Выберите хромосому для исследования",IDC_STATIC,7,100,
+                    211,124,BS_CENTER
+    PUSHBUTTON      "Применить",IDC_BUTTON_APPLY,52,143,121,11
+END
+
+IDD_FITNESS_FUNCTION DIALOGEX 100, 0, 320, 202
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Функция пригодности"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,172,177,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,256,177,50,14
+    PUSHBUTTON      "Сохранить",IDC_BUTTON_SAVE,215,93,41,14,0,
+                    WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Удалить",IDC_BUTTON_DELETE,262,93,39,14,0,
+                    WS_EX_CLIENTEDGE
+    LTEXT           "Вверх",IDC_STATIC,24,57,21,8
+    LTEXT           "Вниз",IDC_STATIC,26,74,18,8
+    PUSHBUTTON      "",IDC_BUTTON_UP,24,48,22,9,0,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "",IDC_BUTTON_DOWN,24,65,22,9,0,WS_EX_CLIENTEDGE
+    GROUPBOX        "Выберите функцию пригодности  или введите свою",
+                    IDC_STATIC,7,2,306,192,BS_CENTER
+    CTEXT           "E+=",IDC_STATIC,29,24,18,12,SS_SUNKEN
+    LTEXT           "Выберите функцию для  обучения. Если хотите использовать ее по умолчанию переместите ее в начало списка.",
+                    IDC_STATIC1,46,95,162,26
+    CTEXT           "FITNESS=",IDC_STATIC,16,155,42,12,SS_SUNKEN
+    CTEXT           "E/1+distance",IDC_STATIC,59,155,48,12,SS_SUNKEN
+    LTEXT           ",где distance - процентное отношение конечного и начального   рассогласования  расстояния робота с ц.т.",
+                    IDC_STATIC,110,155,194,18
+    GROUPBOX        "Значение вычисляемое в каждый такт движения",
+                    IDC_STATIC_TACT,13,11,293,130
+    GROUPBOX        "Значение вычисляемое по истечению времени исследования хромосомы",
+                    IDC_STATIC,13,143,293,32
+    PUSHBUTTON      "Справка",IDC_FITNESS_HELP,250,123,50,14
+    LTEXT           "Подробно о составлении функции можно ознакомиться,нажав ----> ",
+                    IDC_STATIC,15,126,228,10
+    EDITTEXT        IDC_FIT_EDIT,49,24,250,13,ES_AUTOHSCROLL | ES_WANTRETURN
+    LISTBOX         IDC_FIT_LIST,49,37,250,53,LBS_NOINTEGRALHEIGHT | 
+                    WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  130, 10, 235, 55
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "О программе"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "Программа моделирования самообучающегося робота",
+                    IDC_STATIC,13,7,198,8,SS_NOPREFIX
+    LTEXT           "2005 г.",IDC_STATIC,81,40,58,8
+    DEFPUSHBUTTON   "OK",IDOK,178,34,50,14,WS_GROUP
+    LTEXT           "Кафедра Проблемы управления, МИРЭА",IDC_STATIC,13,18,
+                    151,8
+    LTEXT           "Кадочников Михаил Владимирович",IDC_STATIC,13,28,151,8
+END
+
+IDD_FITNESS_FUZZY DIALOG DISCARDABLE  100, 0, 301, 260
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Настройка нечеткой функции пригодности"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,181,218,51,15
+    PUSHBUTTON      "Сохранить",IDSAVE_GRAPH,244,217,50,14
+    PUSHBUTTON      "Загрузить",IDLOAD_GRAPH,244,239,50,14
+    PUSHBUTTON      "Редактировать правила",IDC_LINGVO,197,20,81,56,
+                    BS_MULTILINE | BS_FLAT
+    GROUPBOX        "Правила",IDC_STATIC,181,7,113,83,BS_CENTER
+    PUSHBUTTON      "Cancel",IDCANCEL,182,239,50,14
+    PUSHBUTTON      "Добавить функцию",IDC_ADDINPUT,7,232,77,21,BS_MULTILINE | 
+                    BS_FLAT
+    PUSHBUTTON      "Добавить функцию",IDC_ADDOUTPUT,93,232,77,21,
+                    BS_MULTILINE | BS_FLAT
+    LTEXT           "Выходные функции",IDC_STATIC,99,7,71,8
+    LTEXT           "Входные функции",IDC_STATIC,15,7,62,8
+    GROUPBOX        "Метод нечеткого вывода",IDC_STATIC,181,97,113,48,
+                    BS_CENTER
+    CONTROL         "MAX-MIN",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,215,113,
+                    47,10
+    CONTROL         "MAX-DOT",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,215,129,
+                    49,10
+END
+
+IDD_FUZZY_GRAPH DIALOG DISCARDABLE  0, 0, 367, 267
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Редактирование функции нечеткой логики"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,255,242,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,310,242,50,14
+    CONTROL         "",IDC_STATIC_GRAPH,"Static",SS_BLACKFRAME,30,28,201,186
+    EDITTEXT        IDC_EDIT_NAME,13,242,236,14,ES_AUTOHSCROLL
+    CONTROL         "",IDC_STATIC_DEKART,"Static",SS_BLACKFRAME | WS_BORDER,
+                    14,14,235,214
+    LTEXT           "Название графика:",IDC_STATIC,13,232,67,8
+    LTEXT           "Нажмите и удерживайте левую кнопку мыши для рисования, а правую для стирания.",
+                    IDC_STATIC,260,12,100,33
+    LTEXT           "Каждому входному значению на данном графике может соответствовать только одно выходное значение. Поэтому новые значения перезаписывают старые",
+                    IDC_STATIC,260,53,100,57
+    PUSHBUTTON      "Удалить функцию",IDC_ERASEFUNC,268,178,77,34
+END
+
+IDD_LINGVO DIALOG DISCARDABLE  0, 0, 370, 241
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Редактирование правил"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "OK",IDCLOSE,313,190,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,313,220,50,14
+    EDITTEXT        IDC_EDITPR,7,7,356,160,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL | WS_HSCROLL
+    PUSHBUTTON      "Просмотреть лингвистические переменные",IDC_LINGPR,225,
+                    193,81,36,BS_MULTILINE | BS_FLAT
+    GROUPBOX        "Синтаксис",IDC_STATIC,7,180,208,54
+    LTEXT           "IF переменная IS функция THEN функция",IDC_STATIC,22,
+                    192,147,8
+    LTEXT           "Варианты IF: IF, if, ЕСЛИ, если",IDC_STATIC,22,203,147,
+                    8
+    LTEXT           "Варианты IS: IS, is, ЕСТЬ, есть",IDC_STATIC,22,212,147,
+                    8
+    LTEXT           "Варианты THEN: THEN, then, ТО, то",IDC_STATIC,22,220,
+                    147,8
+    LTEXT           "Знак * перед строкой делает ее комментарием",IDC_STATIC,
+                    14,171,166,8
+END
+
+IDD_READPR DIALOG DISCARDABLE  0, 0, 226, 190
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Лингвистические переменные"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,90,159,50,14
+    LTEXT           "После описания переменной указан ее интервал изменения.\nОднако все эти значения нормируются на интервал [0;1]",
+                    IDC_STATIC,7,7,212,18
+    LTEXT           "Dat - Количество сработавших датчиков [0;8]",IDC_STATIC,
+                    7,28,156,8
+    LTEXT           "AngleError - Рассогласование по углу робота с целевой точкой [-PI;+PI]",
+                    IDC_STATIC,7,41,212,17
+    LTEXT           "Rotate - Направление поворота робота:\n -1 - левое; 0 - нет поворота; 1 - правое",
+                    IDC_STATIC,7,63,136,18
+    LTEXT           "Obstacle - Коэффициент препятствий:\n 0 - нет препятствий; 1 - есть препятствия",
+                    IDC_STATIC,7,86,146,18
+    LTEXT           "Move - Есть ли движения:\n 0 - нет движений; 1 - есть движения",
+                    IDC_STATIC,7,109,146,18
+    LTEXT           "VectorError - Рассогласование  по положению робота с целевой точкой [0;начальное рассогласование]",
+                    IDC_STATIC,7,131,212,18
+END
+
+IDD_FUZZY_GRAPHOUT DIALOG DISCARDABLE  640, 0, 249, 249
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Просмотр выходной функции нечеткой логики"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,74,228,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,129,228,50,14
+    CONTROL         "",IDC_STATIC_GRAPH,"Static",SS_BLACKFRAME,23,21,201,186
+    CONTROL         "",IDC_STATIC_DEKART,"Static",SS_BLACKFRAME | WS_BORDER,
+                    7,7,235,214
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_DIALOG_GA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 360
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 239
+    END
+
+    IDD_DIALOG_CHROMOS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 218
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 224
+    END
+
+    IDD_FITNESS_FUNCTION, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 194
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_FITNESS_FUZZY, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 294
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 253
+    END
+
+    IDD_FUZZY_GRAPH, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 360
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 260
+    END
+
+    IDD_LINGVO, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 363
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 234
+    END
+
+    IDD_READPR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 219
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 183
+    END
+
+    IDD_FUZZY_GRAPHOUT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 242
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 242
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "res\\Icon1.ico"
+IDI_ICON2               ICON    DISCARDABLE     "RES\\Robot.ico"
+IDI_ICON3               ICON    DISCARDABLE     "RES\\RobotDoc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "Обучение робота ""Khepera""\n\nRobot\nRobot Files (*gen)\n.gen\nRobot.Document\nRobot Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "Robot"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_STATUS     "10/10*1000"
+    ID_INDICATOR_TIME       "000"
+    ID_INDICATOR_DISTANCE   "-100@-100"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_CLOSE           "Close the active document\nClose"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Загрузить эту популяцию!"
+    ID_FILE_MRU_FILE2       "Загрузить эту популяцию."
+    ID_FILE_MRU_FILE3       "Загрузить эту популяцию..."
+    ID_FILE_MRU_FILE4       "Загрузить эту популяцию?"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection\nErase"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Показать или скрыть строку состояния"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_MENU_STOP            "Остановить работу робота"
+    ID_STATUS_LOGIC         "Показать логическую схему"
+    ID_STATUS_TEXT          "Показать текстовую информацию"
+    ID_OBSTACLE_OFF         "Откл"
+    ID_OBSTACLE_ON          "Вкл"
+    ID_MENU_POPULATION      "Настройки популяции"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_MENU_TEST            "Проверить сигналы с логических элементов"
+    ID_OBSTACLE_ON3         "Конфигурация 3"
+    ID_OBSTACLE_ON2         "Конфигурация 2"
+    ID_OBSTACLE_ON1         "Конфигурация 1"
+    ID_VIEW_FITNESS         "Показать графики пригодности"
+    ID_VIEW_ROBOT           "Показать движения робота"
+    ID_OBSTACLE_ON4         "Конфигурация 4"
+    ID_MENU_FITNESS         "Выбрать функцию пригодности"
+    ID_MENU_UPDATE          "Перерисовать содержимое окна"
+    ID_MENUITEM32813        "Направление на цель"
+    ID_VIEW_LINE            "Показать/скрыть направление на цель"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_MENUITEM32819        "Показать или скрыть траекторию движения робота"
+    ID_VIEW_TRAJECTORY      "Показать/скрыть траекторию движения робота"
+    ID_MENU_HELP            "Показать справку к программе"
+    ID_STATUS_SOUND         "Включить/отключить звуковой сигнал"
+    ID_VIEW_DAT             "Показать действие датчиков"
+    ID_APP_REFRESH          "Перерисовать содержимое окна"
+    ID_MENU_FITNESS_FUZZY   "Настроить нечеткую функцию пригодности"
+    ID_VIEW_FUZDLG          "Показывать выходную нечеткую функцию"
+    ID_MENU_VALUATION       "Оценить популяцию по выбранной функции пригодности"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_MENU_NEW             "Создать новую популяцию"
+    ID_MENU_OPEN            "Загрузить популяцию из файла"
+    ID_MENU_SAVE            "Сохранить популяцию"
+    ID_MENU_SAVE_AS         "Сохранить популяцию в новый файл"
+    ID_MENU_EXIT            "Выход из программы\nExit"
+    ID_MENU_ABOUT           "О программе"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_MENU_GA              "Настройки генетического алгоритма"
+    ID_MENU_START           "Запустить работу робота"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDM_CONTEXT_SUB1        "Минимальная скорость приложения"
+    IDM_CONTEXT_SUB2        "Нормальная скорость приложения"
+    IDM_CONTEXT_SUB3        "Максимальная скорость приложения"
+    IDM_CONTEXT_PAUSE       "Пауза"
+    IDM_CONTEXT_CONTINUE    "Продолжить"
+    IDM_CONTEXT_CANCEL      "Отмена"
+END
+
+#endif    // Russian resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041904b0"
+        BEGIN
+            VALUE "Comments", "\0"
+            VALUE "CompanyName", "KPU, MIREA\0"
+            VALUE "FileDescription", "\0"
+            VALUE "FileVersion", "1.00\0"
+            VALUE "InternalName", "CheperaKPU\0"
+            VALUE "LegalCopyright", "Copyright (C) 2005\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "CheperaKPU.EXE\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "Robot Application\0"
+            VALUE "ProductVersion", "1.00\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x419, 1200
+    END
+END
+
+#endif    // !_MAC
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\Robot.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

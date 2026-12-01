@@ -1,0 +1,53 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: CheperaKPU - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x419 /fo"Release/CheperaKPU.res" /d "NDEBUG" "E:\Работа\WORKS\LEGO\CheperaKPU\CheperaKPU.rc"" 
+Creating temporary file "C:\DOCUME~1\1E86~1\LOCALS~1\Temp\RSP5B.tmp" with contents
+[
+/nologo /ML /W3 /GX /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Release/CheperaKPU.pch" /YX /Fo"Release/" /Fd"Release/" /FD /c 
+"E:\Работа\WORKS\LEGO\CheperaKPU\CheperaKPU.cpp"
+"E:\Работа\WORKS\LEGO\CheperaKPU\fitness.cpp"
+"E:\Работа\WORKS\LEGO\CheperaKPU\fuzzy.cpp"
+"E:\Работа\WORKS\LEGO\CheperaKPU\game.cpp"
+"E:\Работа\WORKS\LEGO\CheperaKPU\genetic.cpp"
+"E:\Работа\WORKS\LEGO\CheperaKPU\MKMATH\MKMATH.CPP"
+"E:\Работа\WORKS\LEGO\CheperaKPU\parser\parser.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\1E86~1\LOCALS~1\Temp\RSP5B.tmp" 
+Creating temporary file "C:\DOCUME~1\1E86~1\LOCALS~1\Temp\RSP5C.tmp" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:windows /incremental:no /pdb:"Release/CheperaKPU.pdb" /machine:I386 /out:"Release/CheperaKPU.exe" 
+".\Release\CheperaKPU.obj"
+".\Release\fitness.obj"
+".\Release\fuzzy.obj"
+".\Release\game.obj"
+".\Release\genetic.obj"
+".\Release\MKMATH.OBJ"
+".\Release\parser.obj"
+".\Release\CheperaKPU.res"
+]
+Creating command line "link.exe @C:\DOCUME~1\1E86~1\LOCALS~1\Temp\RSP5C.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+CheperaKPU.cpp
+fitness.cpp
+fuzzy.cpp
+game.cpp
+genetic.cpp
+MKMATH.CPP
+parser.cpp
+Linking...
+
+
+
+<h3>Results</h3>
+CheperaKPU.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

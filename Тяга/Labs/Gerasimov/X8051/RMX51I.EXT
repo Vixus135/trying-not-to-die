@@ -1,0 +1,25 @@
+
+	dseg
+	org	030h
+
+rqtaskid:		ds	1	;currently running task id
+rqtaskpriority:		ds	1	;priority of currently running task
+rqclockunit:		ds	1	;clock tick counts
+
+
+	cseg
+
+	org	083h
+
+rqcreatetask:		ds	3	;create task entry
+rqdeletetask:		ds	3	;delete task entry
+rqgetfunctionids:	ds	3	;get function ids entry
+rqdisableinterrupt:	ds	3	;disable interrupt entry
+rqenableinterrupt:	ds	3	;enable interrupt entry
+rqsendmessage:		ds	3	;send message entry
+rqsetinterval:		ds	3	;set time interval
+rqwait:			ds	3	;wait for event entry
+rqallocate:		ds	3	;allocate freespace
+rqdeallocate:		ds	3	;deallocate freespace
+
+

@@ -1,0 +1,14 @@
+:Base Robot
+:Title Robot
+1 Меню
+2 Меню Файл=menu_file>Robot
+2 Меню Вид=menu_view>Robot
+2 Меню Препятствия=menu_obstacle>Robot
+2 Меню Статус=menu_status>Robot
+2 Меню Настройка=menu_options>Robot
+2 Меню Обновить=menu_update>Robot
+2 Меню "?"=menu_?>Robot
+1 Генетические Алгоритмы
+2 Основные понятия ГА=GA>Robot
+1 Функция пригодности
+1 О составлении функции=fitness>Robot
