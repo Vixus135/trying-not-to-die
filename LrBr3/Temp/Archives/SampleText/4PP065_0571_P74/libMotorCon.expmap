@@ -1,0 +1,9 @@
+{
+  global:
+    FB_Motor;
+    FB_Integrator;
+    FB_Regulator;
+    FB_Axis;
+  local:
+    *;
+ };

@@ -1,0 +1,18 @@
+Tue Nov 24 14:13:17 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Tue Nov 24 14:13:17 2026
+No ARsim registration found!
+
+Tue Nov 24 14:13:17 2026
+InstanceName: 01dd7c04ce7d1440
+
+Tue Nov 24 14:13:17 2026
+WorkingDirectory: C:\Users\admin\Desktop\KVBO08_23\LrBr2\Temp\Simulation\SampleText\4PP065_0571_P74\
+
+Tue Nov 24 14:13:17 2026
+COMMAND_COLDSTART
+
+Tue Nov 24 14:13:19 2026
+COMMAND_TERMINATE
+

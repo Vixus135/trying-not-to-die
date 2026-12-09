@@ -1,0 +1,652 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.5.2.102"?>
+<Objects>
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Package.pkg"
+    LogicalPath=""
+    Type="Package.ParentUnknown"
+    LastWriteTime="134383430304282735" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Global.typ"
+    LogicalPath="Global.typ"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Global.var"
+    LogicalPath="Global.var"
+    Type="File"
+    LastWriteTime="134387809469369906"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Package.pkg"
+    LogicalPath="Libraries"
+    Type="Package"
+    LastWriteTime="134383430303405011" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Runtime\Binary.lby"
+    LogicalPath="Libraries.Runtime"
+    Type="Library"
+    LastWriteTime="134363604000000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Runtime\runtime.fun"
+    LogicalPath="Libraries.Runtime.runtime.fun"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Runtime\runtime.typ"
+    LogicalPath="Libraries.Runtime.runtime.typ"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Runtime\runtime.var"
+    LogicalPath="Libraries.Runtime.runtime.var"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Operator\Binary.lby"
+    LogicalPath="Libraries.Operator"
+    Type="Library"
+    LastWriteTime="134363604000000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Operator\operator.fun"
+    LogicalPath="Libraries.Operator.operator.fun"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Operator\operator.typ"
+    LogicalPath="Libraries.Operator.operator.typ"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Operator\operator.var"
+    LogicalPath="Libraries.Operator.operator.var"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIecCon\Binary.lby"
+    LogicalPath="Libraries.AsIecCon"
+    Type="Library"
+    LastWriteTime="134363604000000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIecCon\AsIecCon.fun"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.fun"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIecCon\AsIecCon.typ"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.typ"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIecCon\AsIecCon.var"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.var"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\astime\Binary.lby"
+    LogicalPath="Libraries.astime"
+    Type="Library"
+    LastWriteTime="134363604000000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\astime\astime.fun"
+    LogicalPath="Libraries.astime.astime.fun"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\astime\astime.typ"
+    LogicalPath="Libraries.astime.astime.typ"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\astime\astime.var"
+    LogicalPath="Libraries.astime.astime.var"
+    Type="File"
+    LastWriteTime="134363604000000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\sys_lib\Binary.lby"
+    LogicalPath="Libraries.sys_lib"
+    Type="Library"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\sys_lib\sys_lib.fun"
+    LogicalPath="Libraries.sys_lib.sys_lib.fun"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\sys_lib\sys_lib.typ"
+    LogicalPath="Libraries.sys_lib.sys_lib.typ"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\sys_lib\sys_lib.var"
+    LogicalPath="Libraries.sys_lib.sys_lib.var"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\asstring\Binary.lby"
+    LogicalPath="Libraries.asstring"
+    Type="Library"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\asstring\asstring.fun"
+    LogicalPath="Libraries.asstring.asstring.fun"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\asstring\asstring.typ"
+    LogicalPath="Libraries.asstring.asstring.typ"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\asstring\asstring.var"
+    LogicalPath="Libraries.asstring.asstring.var"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10man\Binary.lby"
+    LogicalPath="Libraries.Acp10man"
+    Type="Library"
+    LastWriteTime="134375752736092876" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10man\Acp10man.typ"
+    LogicalPath="Libraries.Acp10man.Acp10man.typ"
+    Type="File"
+    LastWriteTime="134375752736063070"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10par\Binary.lby"
+    LogicalPath="Libraries.Acp10par"
+    Type="Library"
+    LastWriteTime="134375752736412025" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10par\Acp10par.var"
+    LogicalPath="Libraries.Acp10par.Acp10par.var"
+    Type="File"
+    LastWriteTime="134375752736402056"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\NcGlobal\Binary.lby"
+    LogicalPath="Libraries.NcGlobal"
+    Type="Library"
+    LastWriteTime="134375752736611480" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\NcGlobal\NcGlobal.fun"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.fun"
+    Type="File"
+    LastWriteTime="134375752736571602"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\NcGlobal\NcGlobal.typ"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.typ"
+    Type="File"
+    LastWriteTime="134375752736581570"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\NcGlobal\NcGlobal.var"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.var"
+    Type="File"
+    LastWriteTime="134375752736601559"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sdc\binary.lby"
+    LogicalPath="Libraries.Acp10sdc"
+    Type="Library"
+    LastWriteTime="134375752861537221" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sdc\acp10sdc.var"
+    LogicalPath="Libraries.Acp10sdc.acp10sdc.var"
+    Type="File"
+    LastWriteTime="134375752861517309"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sdc\acp10sdc.typ"
+    LogicalPath="Libraries.Acp10sdc.acp10sdc.typ"
+    Type="File"
+    LastWriteTime="134375752861537221"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10_MC\binary.lby"
+    LogicalPath="Libraries.Acp10_MC"
+    Type="Library"
+    LastWriteTime="134375752872368239" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10_MC\acp10_mc.fun"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.fun"
+    Type="File"
+    LastWriteTime="134375752872318442"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10_MC\acp10_mc.typ"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.typ"
+    Type="File"
+    LastWriteTime="134375752872338310"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10_MC\acp10_mc.var"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.var"
+    Type="File"
+    LastWriteTime="134375752872358304"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\brsystem\binary.lby"
+    LogicalPath="Libraries.brsystem"
+    Type="Library"
+    LastWriteTime="134375752872597626" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\brsystem\brsystem.fun"
+    LogicalPath="Libraries.brsystem.brsystem.fun"
+    Type="File"
+    LastWriteTime="134375752872557734"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\brsystem\brsystem.typ"
+    LogicalPath="Libraries.brsystem.brsystem.typ"
+    Type="File"
+    LastWriteTime="134375752872577683"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\brsystem\brsystem.var"
+    LogicalPath="Libraries.brsystem.brsystem.var"
+    Type="File"
+    LastWriteTime="134375752872597626"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsBrStr\binary.lby"
+    LogicalPath="Libraries.AsBrStr"
+    Type="Library"
+    LastWriteTime="134375752888455193" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsBrStr\AsBrStr.fun"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.fun"
+    Type="File"
+    LastWriteTime="134375752888415291"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsBrStr\AsBrStr.typ"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.typ"
+    Type="File"
+    LastWriteTime="134375752888435300"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsBrStr\AsBrStr.var"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.var"
+    Type="File"
+    LastWriteTime="134375752888455193"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sim\binary.lby"
+    LogicalPath="Libraries.Acp10sim"
+    Type="Library"
+    LastWriteTime="134375773354751140" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sim\acp10sim.var"
+    LogicalPath="Libraries.Acp10sim.acp10sim.var"
+    Type="File"
+    LastWriteTime="134375773354721227"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\Acp10sim\acp10sim.typ"
+    LogicalPath="Libraries.Acp10sim.acp10sim.typ"
+    Type="File"
+    LastWriteTime="134375773354741163"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIOTime\binary.lby"
+    LogicalPath="Libraries.AsIOTime"
+    Type="Library"
+    LastWriteTime="134375773362719822" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIOTime\AsIOTime.fun"
+    LogicalPath="Libraries.AsIOTime.AsIOTime.fun"
+    Type="File"
+    LastWriteTime="134375773362679919"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIOTime\AsIOTime.typ"
+    LogicalPath="Libraries.AsIOTime.AsIOTime.typ"
+    Type="File"
+    LastWriteTime="134375773362699877"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\AsIOTime\AsIOTime.var"
+    LogicalPath="Libraries.AsIOTime.AsIOTime.var"
+    Type="File"
+    LastWriteTime="134375773362719822"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\ANSIC.lby"
+    LogicalPath="Libraries.MotorCon"
+    Type="Library"
+    LastWriteTime="134383427590967773" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\Constants.var"
+    LogicalPath="Libraries.MotorCon.Constants.var"
+    Type="File"
+    LastWriteTime="134383424444043556"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\FB_Integrator.c"
+    LogicalPath="Libraries.MotorCon.FB_Integrator.c"
+    Type="File"
+    LastWriteTime="134407675103720758"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\FB_Motor.c"
+    LogicalPath="Libraries.MotorCon.FB_Motor.c"
+    Type="File"
+    LastWriteTime="134387793105956421"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\FB_Regulator.c"
+    LogicalPath="Libraries.MotorCon.FB_Regulator.c"
+    Type="File"
+    LastWriteTime="134387793105148870"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\MotorCon.fun"
+    LogicalPath="Libraries.MotorCon.MotorCon.fun"
+    Type="File"
+    LastWriteTime="134387812763920753"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\Types.typ"
+    LogicalPath="Libraries.MotorCon.Types.typ"
+    Type="File"
+    LastWriteTime="134383424444751659"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\Libraries\MotorCon\FB_Axis.c"
+    LogicalPath="Libraries.MotorCon.FB_Axis.c"
+    Type="File"
+    LastWriteTime="134407675104668470"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\ncsdcctrl\IEC.prg"
+    LogicalPath="ncsdcctrl"
+    Type="Program"
+    LastWriteTime="134375752698852526" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\ncsdcctrl\ncsdcctrlCyclic.st"
+    LogicalPath="ncsdcctrl.ncsdcctrlCyclic.st"
+    Type="File"
+    LastWriteTime="134375752719577350"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\ncsdcctrl\ncsdcctrlInit.st"
+    LogicalPath="ncsdcctrl.ncsdcctrlInit.st"
+    Type="File"
+    LastWriteTime="134375752719547456"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\ncsdcctrl\ncsdcctrl.typ"
+    LogicalPath="ncsdcctrl.ncsdcctrl.typ"
+    Type="File"
+    LastWriteTime="134375752719507258"
+    Private="true" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\ncsdcctrl\ncsdcctrl.var"
+    LogicalPath="ncsdcctrl.ncsdcctrl.var"
+    Type="File"
+    LastWriteTime="134375752719507258"
+    Private="true" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\acp10etxen\Ett.dob"
+    LogicalPath="acp10etxen"
+    Type="DataObject"
+    LastWriteTime="134375752845470210" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\acp10etxen\acp10etxen.ett"
+    LogicalPath="acp10etxen.acp10etxen.ett"
+    Type="File"
+    LastWriteTime="134375752846008759"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\gAxis01obj\Package.pkg"
+    LogicalPath="gAxis01obj"
+    Type="Package"
+    LastWriteTime="134375752897291831" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\gAxis01obj\gAxis01a\Apt.dob"
+    LogicalPath="gAxis01obj.gAxis01a"
+    Type="DataObject"
+    LastWriteTime="134375752893272314" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\gAxis01obj\gAxis01a\gAxis01a.apt"
+    LogicalPath="gAxis01obj.gAxis01a.gAxis01a.apt"
+    Type="File"
+    LastWriteTime="134383422157092692"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\gAxis01obj\gAxis01i\Ax.dob"
+    LogicalPath="gAxis01obj.gAxis01i"
+    Type="DataObject"
+    LastWriteTime="134375752893980412" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\gAxis01obj\gAxis01i\gAxis01i.ax"
+    LogicalPath="gAxis01obj.gAxis01i.gAxis01i.ax"
+    Type="File"
+    LastWriteTime="134383422143728506"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\ANSIC.prg"
+    LogicalPath="SDCAxisCtrlX"
+    Type="Program"
+    LastWriteTime="134383430304103142" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\Cyclic.c"
+    LogicalPath="SDCAxisCtrlX.Cyclic.c"
+    Type="File"
+    LastWriteTime="134407690313088731"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\Init.c"
+    LogicalPath="SDCAxisCtrlX.Init.c"
+    Type="File"
+    LastWriteTime="134399930279739885"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\Exit.c"
+    LogicalPath="SDCAxisCtrlX.Exit.c"
+    Type="File"
+    LastWriteTime="134383430304053512"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\Types.typ"
+    LogicalPath="SDCAxisCtrlX.Types.typ"
+    Type="File"
+    LastWriteTime="134383430304073306"
+    Private="true" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Logical\SDCAxisCtrlX\Variables.var"
+    LogicalPath="SDCAxisCtrlX.Variables.var"
+    Type="File"
+    LastWriteTime="134387804892739905"
+    Private="true" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\Config.pkg"
+    LogicalPath="SampleText"
+    Type="Configuration.ParentUnknown"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\Hardware.hw"
+    LogicalPath="SampleText.Hardware.hw"
+    Type="File"
+    LastWriteTime="134399953732179347"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\Hardware.hwl"
+    LogicalPath="SampleText.Hardware.hwl"
+    Type="File"
+    LastWriteTime="134375773398254735"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Cpu.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74"
+    Type="Cpu"
+    LastWriteTime="134407603750499495" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Cpu.sw"
+    LogicalPath="SampleText.4PP065_0571_P74.Cpu.sw"
+    Type="File"
+    LastWriteTime="134407603752554538"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Cpu.per"
+    LogicalPath="SampleText.4PP065_0571_P74.Cpu.per"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\IoMap.iom"
+    LogicalPath="SampleText.4PP065_0571_P74.IoMap.iom"
+    Type="File"
+    LastWriteTime="134407625757039703"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\PvMap.vvm"
+    LogicalPath="SampleText.4PP065_0571_P74.PvMap.vvm"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\mapp\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.mapp"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Connectivity\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.Connectivity"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Connectivity\OpcUA\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.Connectivity.OpcUA"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\TextSystem\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.TextSystem"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\UserRoleSystem\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.UserRoleSystem"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\UserRoleSystem\Role.role"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.UserRoleSystem.Role.role"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\UserRoleSystem\User.user"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.UserRoleSystem.User.user"
+    Type="File"
+    LastWriteTime="134363603980000000"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\OwnCertificates\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.OwnCertificates"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\OwnCertificates\Certificates\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.OwnCertificates.Certificates"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\OwnCertificates\PrivateKeys\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.OwnCertificates.PrivateKeys"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.ThirdPartyCertificates"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\SoftwareCertificates\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.ThirdPartyCertificates.SoftwareCertificates"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\CertificateRevocationLists\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.CertificateRevocationLists"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\CertificateStore\CertificateSigningRequests\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.CertificateStore.CertificateSigningRequests"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\AccessAndSecurity\TransportLayerSecurity\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.AccessAndSecurity.TransportLayerSecurity"
+    Type="Package"
+    LastWriteTime="134363603980000000" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Motion\Package.pkg"
+    LogicalPath="SampleText.4PP065_0571_P74.Motion"
+    Type="Package"
+    LastWriteTime="134383419188337473" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Motion\Acp10map.ncm"
+    LogicalPath="SampleText.4PP065_0571_P74.Motion.Acp10map.ncm"
+    Type="File"
+    LastWriteTime="134407695556312043"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Motion\Acp10cfg.ncc"
+    LogicalPath="SampleText.4PP065_0571_P74.Motion.Acp10cfg.ncc"
+    Type="File"
+    LastWriteTime="134375752845271027"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Motion\Acp10sys.br"
+    LogicalPath="SampleText.4PP065_0571_P74.Motion.Acp10sys.br"
+    Type="File"
+    LastWriteTime="134375752745128981"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\4PP065_0571_P74\Motion\Acp10map1.ncm"
+    LogicalPath="SampleText.4PP065_0571_P74.Motion.Acp10map1.ncm"
+    Type="File"
+    LastWriteTime="134383424725944674"
+    Private="false" />
+  <Object
+    Path="C:\Users\admin\Desktop\KVBO08_23\LrBr2\Physical\SampleText\Hardware.jpg"
+    LogicalPath="SampleText.Hardware.jpg"
+    Type="File"
+    LastWriteTime="134399907446646553"
+    Private="false" />
+</Objects>
